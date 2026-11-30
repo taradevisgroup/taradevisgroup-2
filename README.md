@@ -1,5 +1,57 @@
 # Tara Devi’s Group — Website 2
 
-A responsive website based on the eight-page website preview supplied by Tara Devi’s Group, with the supplied landscape, residence and logo assets. The completed source is being prepared for this repository.
+A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
-Built with static HTML, CSS and JavaScript for GitHub Pages. Deployment source: `main` branch, `/ (root)`.
+## Files and editing
+
+- `index.html`: all website content and links, including the Enclave link to `https://www.taradevis.com/` (same tab).
+- `styles.css`: responsive layouts and blue-and-white design; self-hosted Cormorant and Manrope fonts.
+- `script.js`: accessible mobile navigation, privacy dialog and HubSpot enquiry-purpose selection.
+- `assets/`: supplied photographs, the blue-and-silver logo, fonts and their license files.
+- `.nojekyll`: serves the static website directly on GitHub Pages. No build or package installation is required.
+
+The original `taradevisgroup/taradevis-website` repository is separate from this website.
+
+## GitHub Pages
+
+In this repository, open **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
+
+Expected address once GitHub Pages is enabled and its deployment succeeds:
+
+https://taradevisgroup.github.io/taradevisgroup-2/
+
+Future commits to `main` publish through the same GitHub Pages configuration. Use relative asset paths so the project URL works correctly.
+
+## HubSpot form
+
+The website uses the form previously supplied by Tara Devi’s Group:
+
+- Portal: `248005545`
+- Form: `246d4822-f5ae-4e5f-86f1-abfcca5d1de2`
+- Region: `na2`
+- Loader: `https://js-na2.hsforms.net/forms/embed/248005545.js`
+
+The local script is loaded before the deferred HubSpot embed to register the form-ready listener. HubSpot owns the actual fields, validation, consent and submission. Edit these and the embedded form’s internal styling in HubSpot; the website styles its surrounding panel.
+
+The **Purpose** selector uses the public HubSpot V4 API to set the current interest field `0-1/im_interested_in` to `Tara Devis Enclave` for a site visit and `General enquiry` for other purposes. The exact selected purpose is also attached as `website_enquiry_intent` submission metadata. The corporate CTA selects “Corporate relationship”; the header CTA selects “General enquiry”. Selections made before the embed is ready are retained. For dedicated CRM reporting or workflow routing by purpose, create a matching field/workflow in HubSpot; submission metadata alone does not create a CRM property or routing rule. No HubSpot credentials are stored in this repository.
+
+## Supplied imagery
+
+1. `valley-hero.webp`: supplied valley photograph/illustration, used on the right of the split hero.
+2. `who-we-are-mountains.webp`: supplied snow-capped mountain landscape, used in Hospitality & Ownership.
+3. `philosophy-forest.webp`: supplied misty forest, used behind Our Vision.
+4. `tara-devi-enclave-bedroom.webp`: supplied Enclave bedroom photograph.
+5. `downtown-kufri-valley.webp`: supplied sunlit terraced valley, used for Downtown Kufri.
+6. `logo.webp`: the supplied blue-and-silver circular emblem, used in the header, footer and favicon.
+
+Existing web-optimized versions of these same supplied assets were reused from the first website. Fonts are self-hosted; their license notices are in `assets/`.
+
+## PDF placeholders
+
+The PDF is a design/content reference. Bracketed editorial instructions and print page numbers are not website copy. The supplied company name, telephone, RERA number and earlier company biographies replace corresponding PDF placeholders where available. Unprovided registered-office address, corporate email, CIN, dated construction milestone and engineering case study have not been invented. Leadership uses monograms because no approved headshots were supplied. Add the missing corporate details or portraits to the relevant sections when available.
+
+The PDF’s prototype-only enquiry mockup is replaced by the previously requested real HubSpot form. The Enclave link and contact telephone/WhatsApp details retain the established destinations. Downtown Kufri has no booking CTA. Hospitality services remain described as planned, and the supplied qualifications are retained.
+
+## Verification
+
+Check HTML structure, internal anchors, image/font references, JavaScript syntax, HubSpot embed configuration and purpose selection. Check the published HTTP responses after deployment. Never submit test enquiries to the production form.
