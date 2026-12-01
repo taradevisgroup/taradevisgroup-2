@@ -2,6 +2,12 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Content revision — 1 December 2026
+
+The supplied `TD group _ Revamp .docx` updates the company introduction, fourth approach principle, leadership, hospitality, vision and partnership copy. The destinations strip now includes a separate upcoming New Shimla project in place of the state overview. Shubhendu Mishra and Mayank Sharma appear as Directors in the main leadership cards; Aadhya Shukla appears under Executive leadership. Partnerships now feature Strategic Alliances and Hospitality partners.
+
+Following the owner’s clarification, the Kufri feature is named **Upcoming Kufri Project**, with a short forthcoming-details message and no amenity list. The previous booking/registration-invitation sentence is removed. The vision’s former body paragraph is promoted to its heading, followed by the requested news message. Existing branding, imagery, contact links and HubSpot configuration are retained.
+
 ## Files and editing
 
 - `index.html`: all website content and links, including the Enclave link to `https://www.taradevis.com/` (same tab).
@@ -50,7 +56,7 @@ Existing web-optimized versions of these same supplied assets were reused from t
 
 The PDF is a design/content reference. Bracketed editorial instructions and print page numbers are not website copy. The supplied company name, telephone, RERA number and earlier company biographies replace corresponding PDF placeholders where available. Unprovided registered-office address, corporate email, CIN, dated construction milestone and engineering case study have not been invented. Leadership uses monograms because no approved headshots were supplied. Add the missing corporate details or portraits to the relevant sections when available.
 
-The PDF’s prototype-only enquiry mockup is replaced by the previously requested real HubSpot form. The Enclave link and contact telephone/WhatsApp details retain the established destinations. Downtown Kufri has no booking CTA. Hospitality services remain described as planned, and the supplied qualifications are retained.
+The PDF’s prototype-only enquiry mockup is replaced by the previously requested real HubSpot form. The Enclave link and contact telephone/WhatsApp details retain the established destinations. Upcoming Kufri Project has no booking CTA. Hospitality services remain described as planned, and the supplied qualifications are retained.
 
 ## Verification
 
