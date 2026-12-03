@@ -10,6 +10,8 @@ Following the owner’s clarification, the Kufri feature is named **Upcoming Kuf
 
 ## Files and editing
 
+The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Taradevi’s Enclave, Upcoming Kufri Project and Upcoming Phase 2 New Shimla Project. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. Phase 2 reuses the supplied valley landscape with an illustrative-setting caption. Its copy only announces the upcoming project; no new amenity or booking claims are added.
+
 - `index.html`: all website content and links, including the Enclave link to `https://www.taradevis.com/` (same tab).
 - `styles.css`: responsive layouts and blue-and-white design; self-hosted Cormorant and Manrope fonts.
 - `script.js`: accessible mobile navigation, privacy dialog and HubSpot enquiry-purpose selection.
