@@ -10,7 +10,9 @@ Following the owner’s clarification, the Kufri feature is named **Upcoming Kuf
 
 ## Files and editing
 
-The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Taradevi’s Enclave, Upcoming Kufri Project and Upcoming Phase 2 New Shimla Project. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. Phase 2 reuses the supplied valley landscape with an illustrative-setting caption. Its copy only announces the upcoming project; no new amenity or booking claims are added.
+The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Tara Devi’s Enclave, Kufri Project and Phase-2 New Shimla Project. Each panel lists Format and Location using definition-list markup. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. Phase 2 reuses the supplied valley landscape with an illustrative-setting caption.
+
+The owner’s 5 December 2026 update supplies the Enclave amenities and 2,3 & 4 BHK format, the Kufri Luxury Villa & Studio format, and the Phase-2 2,3 & 4 BHK format. It also expands the investment-led approach paragraph, adds Mr. Yash Paul and Mr. Jai Dev Kaundal under Projects & engineering, and replaces Digvijay Jamwal’s short Executive leadership entry with his supplied full biography.
 
 - `index.html`: all website content and links, including the Enclave link to `https://www.taradevis.com/` (same tab).
 - `styles.css`: responsive layouts and blue-and-white design; self-hosted Cormorant and Manrope fonts.
