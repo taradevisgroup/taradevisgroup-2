@@ -10,6 +10,20 @@ Following the owner’s clarification, the Kufri feature is named **Upcoming Kuf
 
 ## Files and editing
 
+The two audience cards (For families of Shimla / For achievers from the metros) sit below the entire three-project grid as shared content. Executive leadership and Projects & engineering each have an introductory paragraph and use the same staff-profile component for names, roles, biographies and circular portrait frames.
+
+### Adding staff photos later
+
+Each of the five staff profiles has a `data-person` identifier in `index.html` and a circle containing initials. Upload the person’s photo into `assets/`, then replace the initials `<span>` inside that person’s `.staff-portrait` with an image, for example:
+
+```html
+<div class="staff-portrait" aria-hidden="true">
+  <img src="assets/aadhya-shukla.webp" alt="" width="176" height="176" loading="lazy">
+</div>
+```
+
+Add the actual photo file before using its path. The existing CSS crops photos into the circle with `object-fit: cover`. The portrait is decorative because the person’s name is already provided beside it. The five identifiers are `aadhya-shukla`, `digvijay-jamwal`, `azal-ghosh`, `yash-paul` and `jai-dev-kaundal`.
+
 The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Tara Devi’s Enclave, Kufri Project and Phase-2 New Shimla Project. Each panel lists Format and Location using definition-list markup. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. Phase 2 reuses the supplied valley landscape with an illustrative-setting caption.
 
 The owner’s 5 December 2026 update supplies the Enclave amenities and 2,3 & 4 BHK format, the Kufri Luxury Villa & Studio format, and the Phase-2 2,3 & 4 BHK format. It also expands the investment-led approach paragraph, adds Mr. Yash Paul and Mr. Jai Dev Kaundal under Projects & engineering, and replaces Digvijay Jamwal’s short Executive leadership entry with his supplied full biography.
