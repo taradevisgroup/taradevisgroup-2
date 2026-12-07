@@ -2,6 +2,12 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Content revision — 7 December 2026
+
+The latest `TD group _ Revamp .docx` changes the company headline to “Professionals who became developers” and introduces the supplied professional-banking and financial-discipline copy. Both hero buttons and the third approach point’s Project information link are removed. The upcoming destination-strip label reads “Upcoming Development”.
+
+The second and third development titles are shortened to **Kufri** and **New Shimla**. All three development titles and the compact HP RERA line remain on one line. Five staff biographies are rewritten as brief, complete summaries sized to fit within three lines across the checked desktop and mobile widths; no biography text is hidden with a line clamp. The Hospitality & Ownership body is replaced by a concise version of the document’s supplied banking, development and construction-quality narrative.
+
 ## Content revision — 1 December 2026
 
 The supplied `TD group _ Revamp .docx` updates the company introduction, fourth approach principle, leadership, hospitality, vision and partnership copy. The destinations strip now includes a separate upcoming New Shimla project in place of the state overview. Shubhendu Mishra and Mayank Sharma appear as Directors in the main leadership cards; Aadhya Shukla appears under Executive leadership. Partnerships now feature Strategic Alliances and Hospitality partners.
@@ -24,7 +30,7 @@ Each of the five staff profiles has a `data-person` identifier in `index.html` a
 
 Add the actual photo file before using its path. The existing CSS crops photos into the circle with `object-fit: cover`. The portrait is decorative because the person’s name is already provided beside it. The five identifiers are `aadhya-shukla`, `digvijay-jamwal`, `azal-ghosh`, `yash-paul` and `jai-dev-kaundal`.
 
-The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Tara Devi’s Enclave, Kufri Project and Phase-2 New Shimla Project. Each panel lists Format and Location using definition-list markup. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. Phase 2 reuses the supplied valley landscape with an illustrative-setting caption.
+The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Tara Devi’s Enclave, Kufri and New Shimla. Each panel lists Format and Location using definition-list markup. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. New Shimla reuses the supplied valley landscape with an illustrative-setting caption.
 
 The owner’s 5 December 2026 update supplies the Enclave amenities and 2,3 & 4 BHK format, the Kufri Luxury Villa & Studio format, and the Phase-2 2,3 & 4 BHK format. It also expands the investment-led approach paragraph, adds Mr. Yash Paul and Mr. Jai Dev Kaundal under Projects & engineering, and replaces Digvijay Jamwal’s short Executive leadership entry with his supplied full biography.
 
