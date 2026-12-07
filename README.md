@@ -2,6 +2,12 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Heading and spacing refinement — 7 December 2026
+
+The latest `TD group _ Revamp  (1).docx` sets the hero headline on two complete lines, centers the Developments, Approach, Leadership and Investments & Partners heading groups, and keeps the requested long section headings on one line on larger screens. Phone headings wrap naturally to preserve readable type. The Kufri format now reads **Luxury Villas & Studios**. Approach point 4 is a concise two-line statement. Both closing sentences beneath the Vision heading are removed.
+
+Section padding is balanced at 72px on larger screens, 64px on tablets and 48px on phones, with reduced hero and Vision height, smaller heading gaps and more consistent spacing through the staff groups and footer. Paragraph line spacing, form controls, the connected development panels, circular staff frames, contact links and HubSpot configuration are retained.
+
 ## Content revision — 7 December 2026
 
 The latest `TD group _ Revamp .docx` changes the company headline to “Professionals who became developers” and introduces the supplied professional-banking and financial-discipline copy. Both hero buttons and the third approach point’s Project information link are removed. The upcoming destination-strip label reads “Upcoming Development”.
