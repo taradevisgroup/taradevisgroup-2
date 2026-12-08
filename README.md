@@ -2,6 +2,18 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Content and leadership revision — 8 December 2026
+
+The latest `TD group _ Revamp .docx` removes the hero eyebrow, names Tara Devi’s Enclave in the active-construction destination strip, replaces the company introduction with “Where financial rigour meets fine living” and the supplied career-banking copy, and changes the developments heading to “Distinctive addresses. Rooted in the mountains.”
+
+A shared caption, “Made for the hills. Chosen from near and far.”, introduces the audience cards. The metro audience now describes a ready, cared-for retreat with fine hospitality. Approach point 3 uses the supplied site-visit and transparency narrative; point 4 is titled “Development with a long view.” and retains the owner’s full investment-lens paragraph from the earlier 8 December request.
+
+Leadership now has an **Our board of directors** group and one **Executive leadership** group covering sales, marketing and construction. All eight people use the same names/roles/biography styling and circular portrait component, with Mr./Ms. honorifics. The former separate Projects & engineering heading and large director monogram cards are removed. The company LinkedIn URL is verified from the official Enclave website. Exact personal LinkedIn URLs and replacement real project photographs were not included in the document and have been requested; existing supplied imagery and accurate captions remain until those sources are provided.
+
+Vision uses the requested “Beginning from Himachal Pradesh, our aim…” phrasing. Investments & Partners and its navigation link are removed, as is the specified upcoming-project/hospitality disclosure paragraph. The Purpose selector uses the proposed **Project enquiry**, **Site visit**, **Existing customer enquiry** and **General enquiry** choices, replacing the obsolete corporate-relationship choice. The ambiguous “CSR” note has been treated as a note about point 3; its heading remains “Confidence through clarity” pending any further instruction. Existing HubSpot IDs, contact channels, project links and 72/64/48px responsive section padding are retained.
+
+The historical notes below document earlier revisions and are superseded by this section where they differ.
+
 ## Heading and spacing refinement — 7 December 2026
 
 The latest `TD group _ Revamp  (1).docx` sets the hero headline on two complete lines, centers the Developments, Approach, Leadership and Investments & Partners heading groups, and keeps the requested long section headings on one line on larger screens. Phone headings wrap naturally to preserve readable type. The Kufri format now reads **Luxury Villas & Studios**. Approach point 4 is a concise two-line statement. Both closing sentences beneath the Vision heading are removed.
@@ -22,11 +34,11 @@ Following the owner’s clarification, the Kufri feature is named **Upcoming Kuf
 
 ## Files and editing
 
-The two audience cards (For families of Shimla / For achievers from the metros) sit below the entire three-project grid as shared content. Executive leadership and Projects & engineering each have an introductory paragraph and use the same staff-profile component for names, roles, biographies and circular portrait frames.
+The two audience cards (For families of Shimla / For achievers from the metros) sit below the entire three-project grid as shared content. The board of directors and the combined Executive leadership group use the same staff-profile component for names, roles, biographies and circular portrait frames. The Executive leadership introduction includes construction and on-site delivery.
 
 ### Adding staff photos later
 
-Each of the five staff profiles has a `data-person` identifier in `index.html` and a circle containing initials. Upload the person’s photo into `assets/`, then replace the initials `<span>` inside that person’s `.staff-portrait` with an image, for example:
+Each of the eight leadership profiles has a `data-person` identifier in `index.html` and a circle containing initials. Upload the person’s photo into `assets/`, then replace the initials `<span>` inside that person’s `.staff-portrait` with an image, for example:
 
 ```html
 <div class="staff-portrait" aria-hidden="true">
@@ -34,7 +46,7 @@ Each of the five staff profiles has a `data-person` identifier in `index.html` a
 </div>
 ```
 
-Add the actual photo file before using its path. The existing CSS crops photos into the circle with `object-fit: cover`. The portrait is decorative because the person’s name is already provided beside it. The five identifiers are `aadhya-shukla`, `digvijay-jamwal`, `azal-ghosh`, `yash-paul` and `jai-dev-kaundal`.
+Add the actual photo file before using its path. The existing CSS crops photos into the circle with `object-fit: cover`. The portrait is decorative because the person’s name is already provided beside it. The eight identifiers are `ajit-agnihotri`, `shubhendu-mishra`, `mayank-sharma`, `aadhya-shukla`, `digvijay-jamwal`, `azal-ghosh`, `yash-paul` and `jai-dev-kaundal`.
 
 The Our Developments section uses one bordered rectangle with three attached, equal-width panels: Tara Devi’s Enclave, Kufri and New Shimla. Each panel lists Format and Location using definition-list markup. The panels share image heights and vertical dividers on larger screens; below 900px they form one connected vertical block with horizontal dividers. New Shimla reuses the supplied valley landscape with an illustrative-setting caption.
 
@@ -69,7 +81,7 @@ The website uses the form previously supplied by Tara Devi’s Group:
 
 The local script is loaded before the deferred HubSpot embed to register the form-ready listener. HubSpot owns the actual fields, validation, consent and submission. Edit these and the embedded form’s internal styling in HubSpot; the website styles its surrounding panel.
 
-The **Purpose** selector uses the public HubSpot V4 API to set the current interest field `0-1/im_interested_in` to `Tara Devis Enclave` for a site visit and `General enquiry` for other purposes. The exact selected purpose is also attached as `website_enquiry_intent` submission metadata. The corporate CTA selects “Corporate relationship”; the header CTA selects “General enquiry”. Selections made before the embed is ready are retained. For dedicated CRM reporting or workflow routing by purpose, create a matching field/workflow in HubSpot; submission metadata alone does not create a CRM property or routing rule. No HubSpot credentials are stored in this repository.
+The **Purpose** selector uses the public HubSpot V4 API to set the current interest field `0-1/im_interested_in` to `Tara Devis Enclave` for a site visit and `General enquiry` for other purposes. The exact selected purpose is also attached as `website_enquiry_intent` submission metadata. The Purpose options are Project enquiry, Site visit, Existing customer enquiry and General enquiry. The header CTA selects “General enquiry”. Selections made before the embed is ready are retained. For dedicated CRM reporting or workflow routing by purpose, create a matching field/workflow in HubSpot; submission metadata alone does not create a CRM property or routing rule. No HubSpot credentials are stored in this repository.
 
 ## Supplied imagery
 
@@ -86,7 +98,7 @@ Existing web-optimized versions of these same supplied assets were reused from t
 
 The PDF is a design/content reference. Bracketed editorial instructions and print page numbers are not website copy. The supplied company name, telephone, RERA number and earlier company biographies replace corresponding PDF placeholders where available. Unprovided registered-office address, corporate email, CIN, dated construction milestone and engineering case study have not been invented. Leadership uses monograms because no approved headshots were supplied. Add the missing corporate details or portraits to the relevant sections when available.
 
-The PDF’s prototype-only enquiry mockup is replaced by the previously requested real HubSpot form. The Enclave link and contact telephone/WhatsApp details retain the established destinations. Upcoming Kufri Project has no booking CTA. Hospitality services remain described as planned, and the supplied qualifications are retained.
+The PDF’s prototype-only enquiry mockup is replaced by the previously requested real HubSpot form. The Enclave link and contact telephone/WhatsApp details retain the established destinations. Upcoming Kufri Project has no booking CTA. The document’s specified upcoming-project/hospitality disclosure paragraph was removed on 8 December; the RERA registration and remaining project disclosures are retained.
 
 ## Verification
 

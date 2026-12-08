@@ -29,7 +29,7 @@
   let hubspotForm = null;
   const applyPurpose = () => {
     if (!hubspotForm) return;
-    const enclave = purpose.value === 'Enclave site visit';
+    const enclave = purpose.value === 'Site visit';
     try {
       hubspotForm.setFieldValue('0-1/im_interested_in', enclave ? 'Tara Devis Enclave' : 'General enquiry');
       hubspotForm.setExtraSubmissionMetadata({ website_project: enclave ? 'Tara Devi Enclave' : 'General enquiry', website_enquiry_intent: purpose.value });
