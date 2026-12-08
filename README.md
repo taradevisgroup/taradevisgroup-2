@@ -2,6 +2,16 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Latest document and development images — 8 December 2026
+
+The newest `TD group _ Revamp .docx` updates the About heading to “Founded by bankers. Driven by fundamentals.”, combines the Enclave amenities into one paragraph, changes the shared audience caption to “Residences for every way of living in the hills.” and gives the metro audience the supplied “A home that works while you are away…” wording. Approach point 2 now contains the supplied land-responsibility and natural-contours narrative. Hospitality & Ownership says “former bankers”.
+
+Following the owner’s clarification, the board heading and introduction align with the left edge of Executive leadership and use matching heading typography. Only “Different homes. Exceptional addresses. One consistent standard.” returns beneath the Vision heading, with a compact 24px gap. The previously revised Vision headline is retained, and the news line remains removed.
+
+The document supplies two new architectural visualisations. Its `word/media/image10.png` is the Enclave exterior, encoded as `assets/tara-devi-enclave-architecture.webp` (1600×1200). Its `word/media/image4.jpg` is the Kufri villa view, encoded as `assets/kufri-villas-architecture.webp` (1529×2048). Image composition is preserved in the source assets, with responsive cropping controlled in CSS; captions and alt text identify them as architectural visualisations. The earlier bedroom/landscape files remain available in the repository but are no longer displayed on these two cards.
+
+The hero, connected three-panel development layout, board/executive biographies and circular portrait frames, balanced section padding, Enclave destination link, company LinkedIn link and existing HubSpot form remain in place. This section supersedes earlier notes where they differ.
+
 ## Content and leadership revision — 8 December 2026
 
 The latest `TD group _ Revamp .docx` removes the hero eyebrow, names Tara Devi’s Enclave in the active-construction destination strip, replaces the company introduction with “Where financial rigour meets fine living” and the supplied career-banking copy, and changes the developments heading to “Distinctive addresses. Rooted in the mountains.”
@@ -88,8 +98,8 @@ The **Purpose** selector uses the public HubSpot V4 API to set the current inter
 1. `valley-hero.webp`: supplied valley photograph/illustration, used on the right of the split hero.
 2. `who-we-are-mountains.webp`: supplied snow-capped mountain landscape, used in Hospitality & Ownership.
 3. `philosophy-forest.webp`: supplied misty forest, used behind Our Vision.
-4. `tara-devi-enclave-bedroom.webp`: supplied Enclave bedroom photograph.
-5. `downtown-kufri-valley.webp`: supplied sunlit terraced valley, used for Downtown Kufri.
+4. `tara-devi-enclave-architecture.webp`: latest supplied Enclave exterior visualisation, used on the Enclave card. The earlier bedroom photograph remains as an unused asset.
+5. `kufri-villas-architecture.webp`: latest supplied Kufri villa visualisation, used on the Kufri card. The earlier terraced-valley image remains as an unused asset.
 6. `logo.webp`: the supplied blue-and-silver circular emblem, used in the header, footer and favicon.
 
 Existing web-optimized versions of these same supplied assets were reused from the first website. Fonts are self-hosted; their license notices are in `assets/`.
