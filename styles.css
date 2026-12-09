@@ -34,10 +34,12 @@
 @media(max-width:760px){.development-audience-caption{margin:28px auto 22px}.staff-profiles{grid-template-columns:1fr;gap:24px}.board-profiles .staff-profile{display:block}.board-profiles .staff-bio{margin-top:18px}}
 .company-linkedin{display:inline-block;margin-top:18px;font-size:.875rem;line-height:1.7;color:var(--sky)}
 /* Share desktop card rows so descriptions of different lengths keep facts aligned. */
+@supports(grid-template-rows:subgrid){
 @media(min-width:901px){
   .development-grid{grid-template-rows:repeat(5,auto)}
   .development-card{display:grid;grid-row:span 5;grid-template-rows:subgrid}
   .development-body{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+}
 }
 
 .leadership .board-heading{text-align:left;border-top:1px solid #53748e;padding-top:20px;margin-bottom:24px}.leadership .board-heading h2{font-size:2.3rem;white-space:normal}.leadership .board-heading .section-intro{max-width:980px;margin:18px 0 0}.vision-content>p.vision-signature{margin-top:24px}

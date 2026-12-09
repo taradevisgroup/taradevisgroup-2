@@ -21,6 +21,35 @@
   });
   window.matchMedia('(max-width: 1000px)').addEventListener('change', () => setMenu(false));
 
+  // Keep the fact rows aligned in browsers without CSS subgrid support.
+  const developmentGrid = document.querySelector('.development-grid');
+  if (developmentGrid && !CSS.supports('grid-template-rows', 'subgrid')) {
+    const desktopCards = window.matchMedia('(min-width: 901px)');
+    const groups = ['.development-heading', '.development-copy'].map(selector =>
+      Array.from(developmentGrid.querySelectorAll(selector))
+    );
+    let alignmentFrame;
+    const alignDevelopmentFacts = () => {
+      groups.flat().forEach(element => element.style.removeProperty('min-height'));
+      if (!desktopCards.matches) return;
+      const heights = groups.map(elements =>
+        Math.ceil(Math.max(...elements.map(element => element.getBoundingClientRect().height)))
+      );
+      groups.forEach((elements, index) => elements.forEach(element => {
+        element.style.minHeight = `${heights[index]}px`;
+      }));
+    };
+    const scheduleAlignment = () => {
+      cancelAnimationFrame(alignmentFrame);
+      alignmentFrame = requestAnimationFrame(alignDevelopmentFacts);
+    };
+    if ('ResizeObserver' in window) new ResizeObserver(scheduleAlignment).observe(developmentGrid);
+    window.addEventListener('resize', scheduleAlignment);
+    desktopCards.addEventListener('change', scheduleAlignment);
+    document.fonts?.ready.then(scheduleAlignment);
+    scheduleAlignment();
+  }
+
   // Keep the real HubSpot form in charge of validation, consent and submission.
   // The local Purpose selector writes both the existing CRM interest field and
   // submission metadata through HubSpot's public V4 API, including before ready.
