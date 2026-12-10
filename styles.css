@@ -47,6 +47,6 @@
 @media(max-width:760px){.leadership .board-heading h2{font-size:2.2rem}}
 
 .staff-linkedin .staff-linkedin-arrow{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}
-.staff-profile .staff-bio{max-width:20rem;text-wrap:pretty}.approach-grid article p{max-width:19.5rem;text-wrap:pretty}
+.staff-profile .staff-bio,.approach-grid article p{max-width:none;text-wrap:pretty}
 
 
