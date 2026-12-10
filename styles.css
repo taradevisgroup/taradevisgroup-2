@@ -33,6 +33,7 @@
 @media(max-width:1000px){.board-profiles{grid-template-columns:1fr;gap:24px}.board-profiles .staff-profile{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.board-profiles .staff-bio{margin-top:0}}
 @media(max-width:760px){.development-audience-caption{margin:28px auto 22px}.staff-profiles{grid-template-columns:1fr;gap:24px}.board-profiles .staff-profile{display:block}.board-profiles .staff-bio{margin-top:18px}}
 .company-linkedin{display:inline-block;margin-top:18px;font-size:.875rem;line-height:1.7;color:var(--sky)}
+.staff-linkedin{display:inline-flex;align-items:center;gap:7px;min-height:36px;max-width:100%;margin-top:8px;color:var(--sky);font-family:var(--sans);font-size:.8125rem;font-weight:600;line-height:1.4;text-decoration:underline;text-underline-offset:4px;letter-spacing:0}.staff-linkedin svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}.staff-linkedin:hover{color:var(--white)}.staff-linkedin[data-linkedin-status=sample]{color:#ccdae5}
 /* Share desktop card rows so descriptions of different lengths keep facts aligned. */
 @supports(grid-template-rows:subgrid){
 @media(min-width:901px){
@@ -44,3 +45,5 @@
 
 .leadership .board-heading{text-align:left;border-top:1px solid #53748e;padding-top:20px;margin-bottom:24px}.leadership .board-heading h2{font-size:2.3rem;white-space:normal}.leadership .board-heading .section-intro{max-width:980px;margin:18px 0 0}.vision-content>p.vision-signature{margin-top:24px}
 @media(max-width:760px){.leadership .board-heading h2{font-size:2.2rem}}
+
+.staff-linkedin .staff-linkedin-arrow{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}
