@@ -2,6 +2,16 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Latest document revision — 10 December 2026
+
+The supplied `TD group _ Revamp .docx` replaces the second part of the About introduction with the exact long-term-value and investment-returns wording, changes the Enclave’s destination-strip and project-card location labels to **Shimla**, removes the specified sentences from approach points 1 and 4, and replaces the Hospitality & Ownership body with the supplied hospitality-led paragraph. Point 4’s remaining closing sentence is kept grammatical as “We build value for clients, the company and the wider community.”
+
+The People Behind the Group label, Board of Directors title and introduction, and Executive leadership heading and introduction are centered. Individual profiles retain their left-aligned text, full biographies, names and roles. Six owner-supplied personal LinkedIn links remain; the two sample search links are removed. Executive profile rows align the biography baselines after those removals.
+
+The document’s `word/media/image6.png` becomes `assets/tara-devi-enclave-sunset.webp` (2048×1127), replacing the Enclave development-card image. Its `word/media/image11.png` becomes `assets/hospitality-hill-town.webp` (932×494), replacing the Hospitality & Ownership landscape. Both are web-optimized encodings of the supplied images; older assets remain available but are unused in these two positions.
+
+The latest residential quote, title-cased board heading, connected development panels and their aligned Format/Location rows, remaining imagery, contact links and existing HubSpot integration are retained. This revision supersedes historical notes below where they differ.
+
 ## Latest document and development images — 8 December 2026
 
 The newest `TD group _ Revamp .docx` updates the About heading to “Founded by bankers. Driven by fundamentals.”, combines the Enclave amenities into one paragraph, changes the shared audience caption to “Residences for every way of living in the hills.” and gives the metro audience the supplied “A home that works while you are away…” wording. Approach point 2 now contains the supplied land-responsibility and natural-contours narrative. Hospitality & Ownership says “former bankers”.
