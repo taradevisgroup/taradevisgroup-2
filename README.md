@@ -2,6 +2,16 @@
 
 A separate, responsive static website for **taradevisgroup/taradevisgroup-2**, recreated from the supplied eight-page `Taradevis_Website_Printable_by_ChatGPT.pdf`. It follows the PDF’s page order, split hero, development feature, approach grid, leadership, hospitality, vision, partnerships and contact layout, adapted to the established blue-and-white branding and supplied logo.
 
+## Latest page flow and copy — 11 December 2026
+
+The supplied `TD group _ Revamp  (1).docx` moves Our Vision directly after Who We Are and removes the redundant Our vision link within About. The Hospitality & Ownership section and its navigation link are removed. The main section order is now Hero → Who We Are → Our Vision → Developments → Approach → Leadership → Contact.
+
+Developments uses the revised premium heading “Distinctive addresses. Designed for refined living.” The shared audience cards appear directly beneath that heading, followed by “Live here always. Or arrive whenever life allows.” and then the three connected development panels. Each development image has the short visible note “Note: Artistic render”, including the third landscape image. Existing image files, image dimensions and aligned Format/Location rows are retained.
+
+The company introduction now describes “premium residences & hospitality assets” while retaining the former-bankers background and the rest of the investment-focused copy. The board introduction is removed. Mayank’s biography uses “while assisting in long term growth”; the Executive leadership introduction keeps its first sentence; and Azal’s biography no longer ends with “for Enclave.” All people, roles, six supplied LinkedIn profiles, contact links and the HubSpot integration remain in place. Paragraphs continue to flow naturally across their card widths.
+
+This revision supersedes historical notes below where they differ.
+
 ## Latest document revision — 10 December 2026
 
 The supplied `TD group _ Revamp .docx` replaces the second part of the About introduction with the exact long-term-value and investment-returns wording, changes the Enclave’s destination-strip and project-card location labels to **Shimla**, removes the specified sentences from approach points 1 and 4, and replaces the Hospitality & Ownership body with the supplied hospitality-led paragraph. Point 4’s remaining closing sentence is kept grammatical as “We build value for clients, the company and the wider community.”
