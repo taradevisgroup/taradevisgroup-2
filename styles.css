@@ -54,3 +54,19 @@
 .leadership-support>div>h3,.leadership-support .staff-group-intro{text-align:center}.leadership-support .staff-group-intro{margin-inline:auto}.staff-profiles .staff-profile{display:grid;grid-template-rows:1fr auto}
 
 .development-image .image-note{left:auto;right:14px;bottom:14px;padding:6px 10px;background:rgba(11,46,78,.82);font-size:.6875rem;line-height:1.5;letter-spacing:.02em}
+
+.development-tabs{display:flex;width:100%;max-width:320px;margin:0 auto 28px;border:1px solid var(--navy);background:var(--white)}
+.development-tabs[hidden],.development-panel[hidden]{display:none}
+.development-tab{flex:1;min-width:0;padding:14px 20px;border:0;background:transparent;color:var(--navy);font:600 .9375rem/1.5 var(--sans);cursor:pointer}
+.development-tab+.development-tab{border-left:1px solid var(--navy)}
+.development-tab:hover{background:var(--pale)}
+.development-tab[aria-selected="true"]{background:var(--navy);color:var(--white)}
+.development-tab:focus-visible,.development-panel:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.development-location{text-align:center;margin-bottom:28px}
+.development-location .eyebrow{margin-bottom:6px}
+.development-location h3{font-size:2.2rem;line-height:1.15}
+.development-coastal{padding:clamp(36px,6vw,72px) clamp(24px,5vw,64px);border:1px solid var(--line);background:var(--white);text-align:center}
+.development-coastal .eyebrow{margin-bottom:14px}
+.development-coastal h3{font-size:clamp(2.5rem,4.5vw,4rem);line-height:1.1}
+.coastal-philosophy{max-width:760px;margin:24px auto 0;color:var(--text);font-size:1.0625rem;line-height:1.85}
+#mountains-panel:not([hidden])+.development-coastal{margin-top:32px}

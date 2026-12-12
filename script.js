@@ -23,6 +23,7 @@
 
   // Keep the fact rows aligned in browsers without CSS subgrid support.
   const developmentGrid = document.querySelector('.development-grid');
+  let refreshDevelopmentAlignment = () => {};
   if (developmentGrid && !CSS.supports('grid-template-rows', 'subgrid')) {
     const desktopCards = window.matchMedia('(min-width: 901px)');
     const groups = ['.development-heading', '.development-copy'].map(selector =>
@@ -31,7 +32,7 @@
     let alignmentFrame;
     const alignDevelopmentFacts = () => {
       groups.flat().forEach(element => element.style.removeProperty('min-height'));
-      if (!desktopCards.matches) return;
+      if (!desktopCards.matches || developmentGrid.closest('[hidden]')) return;
       const heights = groups.map(elements =>
         Math.ceil(Math.max(...elements.map(element => element.getBoundingClientRect().height)))
       );
@@ -43,11 +44,47 @@
       cancelAnimationFrame(alignmentFrame);
       alignmentFrame = requestAnimationFrame(alignDevelopmentFacts);
     };
+    refreshDevelopmentAlignment = scheduleAlignment;
     if ('ResizeObserver' in window) new ResizeObserver(scheduleAlignment).observe(developmentGrid);
     window.addEventListener('resize', scheduleAlignment);
     desktopCards.addEventListener('change', scheduleAlignment);
     document.fonts?.ready.then(scheduleAlignment);
     scheduleAlignment();
+  }
+
+  // Enhance the destination sections into tabs; both remain readable without JavaScript.
+  const developmentTabs = document.querySelector('.development-tabs');
+  if (developmentTabs) {
+    const tabs = Array.from(developmentTabs.querySelectorAll('[role="tab"]'));
+    const selectDevelopmentTab = (selectedTab, focus = false) => {
+      tabs.forEach(tab => {
+        const selected = tab === selectedTab;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        panel.hidden = !selected;
+        panel.setAttribute('role', 'tabpanel');
+        panel.setAttribute('aria-labelledby', tab.id);
+        panel.tabIndex = 0;
+      });
+      refreshDevelopmentAlignment();
+      if (focus) selectedTab.focus();
+    };
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => selectDevelopmentTab(tab));
+      tab.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        selectDevelopmentTab(tabs[next], true);
+      });
+    });
+    selectDevelopmentTab(tabs[0]);
+    developmentTabs.hidden = false;
   }
 
   // Keep the real HubSpot form in charge of validation, consent and submission.

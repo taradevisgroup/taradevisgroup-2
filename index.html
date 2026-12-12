@@ -17,8 +17,8 @@
   <link rel="preload" href="assets/cormorant-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/manrope-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/valley-hero.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css?v=20261211.2">
-  <script src="script.js?v=20261209.2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261212.1">
+  <script src="script.js?v=20261212.1" defer></script>
   <script id="hubspot-embed-script" src="https://js-na2.hsforms.net/forms/embed/248005545.js" defer></script>
 </head>
 <body>
@@ -40,7 +40,6 @@
       </div>
       <div class="hero-image"><img src="assets/valley-hero.webp" width="1672" height="941" fetchpriority="high" alt="Morning light over a quiet mountain valley, with layers of blue peaks and cedar-covered slopes"></div>
     </section>
-    <div class="destinations" aria-label="Our destinations"><div class="wrap destination-grid"><div><strong>Tara Devi’s Enclave · Shimla</strong></div><div><strong>Kufri</strong></div><div><strong>New Shimla</strong></div></div></div>
 
     <section class="section about" id="about" aria-labelledby="about-title"><div class="wrap split-intro">
       <div><p class="eyebrow">WHO WE ARE</p><h2 id="about-title">Founded by bankers.<br><em>Driven by fundamentals.</em></h2></div>
@@ -51,6 +50,12 @@
 
     <section class="section developments" id="developments" aria-labelledby="developments-title"><div class="wrap">
       <div class="section-heading-centered"><p class="eyebrow">OUR DEVELOPMENTS</p><h2 id="developments-title">Distinctive addresses. <em>Designed for refined living.</em></h2></div>
+      <div class="development-tabs" role="tablist" aria-label="Development destinations" hidden>
+        <button class="development-tab" type="button" role="tab" id="mountains-tab" aria-controls="mountains-panel" aria-selected="true">Mountains</button>
+        <button class="development-tab" type="button" role="tab" id="coastal-tab" aria-controls="coastal-panel" aria-selected="false" tabindex="-1">Coastal</button>
+      </div>
+      <div class="development-panel" id="mountains-panel">
+      <div class="development-location"><p class="eyebrow">LOCATION</p><h3>Shimla</h3></div>
       <div class="development-audiences" role="group" aria-label="Homes for different ways of living">
         <article class="audience-card" aria-labelledby="families-title"><h3 id="families-title">For families of Shimla</h3><p>A first home with the conveniences of the city: gated, serviced and close to Mall Road.</p></article>
         <article class="audience-card" aria-labelledby="achievers-title"><h3 id="achievers-title">For achievers from the metros</h3><p>A home that works while you are away and welcomes you when you arrive.</p></article>
@@ -75,13 +80,19 @@
           </div>
         </article>
         <article class="development-card" aria-labelledby="phase-two-title">
-          <figure class="development-image development-image-phase-two"><img src="assets/valley-hero.webp" width="1672" height="941" loading="lazy" alt="Illustrative mountain landscape with a cedar-covered hillside and layers of distant peaks"><figcaption class="image-note">Note: Artistic render</figcaption></figure>
+          <figure class="development-image development-image-phase-two"><img src="assets/valley-hero.webp" width="1672" height="941" loading="lazy" alt="Illustrative mountain landscape with a cedar-covered hillside and layers of distant peaks"><figcaption class="image-note">Reference Image</figcaption></figure>
           <div class="development-body">
             <div class="development-heading"><p class="eyebrow">UPCOMING DEVELOPMENT</p><h3 id="phase-two-title">New Shimla</h3></div>
             <div class="development-copy"><p>Our Next Development in Himachal Pradesh. Further details will be shared when the requisite approvals and publication clearances are in place.</p></div>
             <dl class="development-facts"><div><dt>Format</dt><dd>2,3 &amp; 4 BHK</dd></div><div><dt>Location</dt><dd>New Shimla</dd></div></dl>
           </div>
         </article>
+      </div>
+      </div>
+      <div class="development-panel development-coastal" id="coastal-panel">
+        <p class="eyebrow">COASTAL</p>
+        <h3>Coming Soon</h3>
+        <p class="coastal-philosophy">Having shaped our craft in the mountains, we now turn to the sea, guided by one belief: the finest addresses are the ones the world is yet to find. Where the tide keeps our secret, A new story awaits...</p>
       </div>
     </div></section>
 
