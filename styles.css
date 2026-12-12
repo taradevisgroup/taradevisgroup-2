@@ -70,3 +70,4 @@
 .development-coastal h3{font-size:clamp(2.5rem,4.5vw,4rem);line-height:1.1}
 .coastal-philosophy{max-width:760px;margin:24px auto 0;color:var(--text);font-size:1.0625rem;line-height:1.85}
 #mountains-panel:not([hidden])+.development-coastal{margin-top:32px}
+.development-audiences+.development-grid{margin-top:28px}
